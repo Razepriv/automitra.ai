@@ -159,3 +159,24 @@ This project is created for AutoMitra AI. The character illustrations are custom
 
 For questions or issues, please contact the AutoMitra AI team.
 
+## Production Deployment
+
+To run in production mode:
+
+```bash
+npm run build
+npm start
+```
+
+- Ensure all environment variables are set in your deployment environment if needed.
+- All static assets in `public/` are optimized for web delivery.
+- Remove unused dependencies with `npm prune` and deduplicate with `npm dedupe`.
+
+### Recommended Hosting
+- Vercel (native Next.js support)
+- Any Node.js-compatible server (e.g., DigitalOcean, AWS, Azure, etc.)
+
+---
+
+For any issues, see the [COMPLETE.md](COMPLETE.md) or [QUICKSTART.md](QUICKSTART.md) for more details.
+

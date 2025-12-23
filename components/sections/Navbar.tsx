@@ -52,7 +52,13 @@ export function Navbar() {
             </div>
 
             <div className="flex items-center space-x-4">
-              <Button variant="primary" size="sm" onClick={() => setIsModalOpen(true)}>
+              <Button
+                variant="primary"
+                size="sm"
+                onClick={() => {
+                  window.location.href = 'https://platform.automitra.ai';
+                }}
+              >
                 Launch AI Team
               </Button>
             </div>
